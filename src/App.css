@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  /* Definisikan warna di sini */
+  --color-brand: #0A2A4A;
+  --color-brand-soft: #163B66;
+  --color-accent: #9CA3AF;
+  --color-dark: #111827;
+}
